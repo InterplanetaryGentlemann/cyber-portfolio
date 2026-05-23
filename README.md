@@ -1,2 +1,4 @@
-# cyber-portfolio
-Writeup of NCL CTF Experience
+# NCL Spring 2026
+Performance reports and challenge wirteups for the Spring 2026 NCL Game.
+
+Though I had toyed around with CTF challenges at conferences and through online platforms like HacktheBox, this will have been the first competition I spent significant effort and hours on to succeed. It was a fantastic oppurtunity to reinforce a lot of the fundamentals I have been studying over the past couple years. Reading and decoding binary off of IBM punch cards, dissecting unknown protocols in wireshark and honing my skills in log parsing without a SIEM were some of my highlights through the competition time. My overall favorite challenge to do was the Final log analysis challenge in the Team Game. You were given entry logs, Wireless AP Logs and a few maps of an office location, and had to manually track down employees throughout the day to find where they disappeared off the wireless network in order to find the possible location of a rogue access point. That challenge took me almost a full competition day to work out. 
